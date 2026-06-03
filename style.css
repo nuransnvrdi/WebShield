@@ -1,0 +1,399 @@
+body {
+    width: 330px;
+    margin: 0;
+    background: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    position: relative;
+    padding: 18px;
+    background: #0f172a;
+    overflow: hidden;
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #38bdf8 0%, #2563eb 45%, #4f46e5 100%);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    box-shadow:
+        0 0 18px rgba(37, 99, 235, 0.55),
+        inset 0 1px 1px rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(147, 197, 253, 0.45);
+}
+
+.logo::before {
+    content: "WS";
+}
+
+.lock-icon,
+.lock-shackle,
+.lock-body {
+    display: none;
+}
+
+h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.header p {
+    margin: 3px 0 0;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Settings button */
+
+.settings-icon {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    background: #1e293b;
+    cursor: pointer;
+    padding: 0;
+}
+
+.settings-icon span,
+.settings-icon span::before,
+.settings-icon span::after {
+    content: "";
+    display: block;
+    width: 16px;
+    height: 2px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    margin: 0 auto;
+}
+
+.settings-icon span::before {
+    transform: translateY(-6px);
+}
+
+.settings-icon span::after {
+    transform: translateY(4px);
+}
+
+.settings-icon:hover {
+    background: #334155;
+}
+
+/* Cards */
+
+.status-card {
+    padding: 14px;
+    border-radius: 18px;
+    margin-bottom: 16px;
+    animation: fadeIn 0.25s ease-in-out;
+}
+
+.status-card h2 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.status-card p {
+    margin: 6px 0 0;
+    font-size: 13px;
+}
+
+.safe {
+    background: #14532d;
+    border: 1px solid #22c55e;
+}
+
+.suspicious {
+    background: #854d0e;
+    border: 1px solid #facc15;
+}
+
+.danger {
+    background: #7f1d1d;
+    border: 1px solid #ef4444;
+}
+
+.score-section,
+.website-box {
+    background: #1e293b;
+    padding: 14px;
+    border-radius: 18px;
+    margin-bottom: 16px;
+    border: 1px solid #334155;
+}
+
+.score-section {
+    animation: fadeIn 0.35s ease-in-out;
+}
+
+.website-box {
+    padding: 16px;
+    animation: fadeIn 0.45s ease-in-out;
+}
+
+.score-text {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.score-text span,
+.website-box span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.website-box span {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.score-text strong,
+.website-box strong {
+    color: #e2e8f0;
+    font-size: 14px;
+    word-break: break-all;
+}
+
+.progress-bar {
+    height: 9px;
+    background: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 75%;
+    background: #ef4444;
+    transition: width 0.4s ease-in-out, background 0.3s ease-in-out;
+}
+
+.copy-btn {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 14px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.copy-btn:hover {
+    opacity: 0.9;
+    transform: scale(1.03);
+}
+
+.details,
+.features,
+.history-box {
+    background: #020617;
+    padding: 14px;
+    border-radius: 18px;
+    border: 1px solid #1e293b;
+    margin-top: 14px;
+}
+
+.details h3,
+.features h3,
+.history-box h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 6px;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.feature-grid span {
+    background: #1e293b;
+    color: #cbd5e1;
+    font-size: 11px;
+    padding: 7px 8px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Scan History */
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.history-header h3 {
+    margin: 0;
+}
+
+#clearHistoryBtn {
+    border: none;
+    background: #334155;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 11px;
+    transition: 0.2s ease;
+}
+
+#clearHistoryBtn:hover {
+    background: #475569;
+    transform: scale(1.03);
+}
+
+.history-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.history-box li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #1e293b;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+.history-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    margin-top: 5px;
+    flex-shrink: 0;
+}
+
+.dot-safe {
+    background: #22c55e;
+}
+
+.dot-suspicious {
+    background: #facc15;
+}
+
+.dot-danger {
+    background: #ef4444;
+}
+
+.history-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.history-content strong {
+    color: #e2e8f0;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.history-content span {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.history-safe {
+    color: #22c55e;
+}
+
+.history-suspicious {
+    color: #facc15;
+}
+
+.history-danger {
+    color: #ef4444;
+}
+
+/* Settings panel */
+
+.settings-panel {
+    display: none;
+    position: absolute;
+    top: 48px;
+    right: 12px;
+    width: 190px;
+    background: #020617;
+    padding: 14px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    z-index: 10;
+}
+
+.settings-panel.show-settings {
+    display: block;
+}
+
+.settings-panel h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+.settings-panel label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.footer {
+    margin-top: 14px;
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

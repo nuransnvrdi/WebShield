@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <button id="settingsBtn" class="settings-icon">
+            <span></span>
+        </button>
+
+        <div class="header">
+            <div class="logo">
+                <div class="lock-icon">
+                    <div class="lock-shackle"></div>
+                    <div class="lock-body"></div>
+                </div>
+            </div>
+
+            <div>
+                <h1>WebShield</h1>
+                <p>Phishing URL Detection</p>
+            </div>
+        </div>
+
+        <div class="status-card" id="statusCard">
+            <h2 id="statusTitle">Suspicious Website</h2>
+            <p id="statusDescription">Analyzing website security...</p>
+        </div>
+
+        <div class="score-section">
+            <div class="score-text">
+                <span>Risk Score</span>
+                <strong id="scoreValue">75%</strong>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+
+        <div class="website-box">
+            <span>Current Website</span>
+            <strong id="siteName">Loading...</strong>
+        </div>
+
+        <button id="copyUrlBtn" class="copy-btn">Copy URL</button>
+
+        <div class="details">
+            <h3 id="reasonsTitle">Analysis Details</h3>
+            <ul id="reasonsList">
+                <li>Analyzing...</li>
+            </ul>
+        </div>
+
+        <div class="features">
+            <h3>Detection Features</h3>
+            <div class="feature-grid">
+                <span>HTTPS Check</span>
+                <span>Keyword Analysis</span>
+                <span>URL Length</span>
+                <span>Hyphen Check</span>
+                <span>IP Detection</span>
+                <span>Subdomain Check</span>
+            </div>
+        </div>
+
+        <div class="history-box">
+            <div class="history-header">
+                <h3>Scan History</h3>
+                <button id="clearHistoryBtn">Clear</button>
+            </div>
+            <ul id="historyList">
+                <li>No history yet</li>
+            </ul>
+        </div>
+
+        <div class="settings-panel" id="settingsPanel">
+            <h3>Settings</h3>
+            <label><input type="checkbox" checked> HTTPS Check</label>
+            <label><input type="checkbox" checked> Keyword Detection</label>
+            <label><input type="checkbox" checked> IP Detection</label>
+        </div>
+
+        <div class="footer">
+            Software Security Project 2026
+        </div>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
